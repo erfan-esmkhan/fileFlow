@@ -30,3 +30,10 @@
 .dark .footer-socials a{background:var(--surface)}
 @media(max-width:760px){.site-footer{grid-template-columns:1fr 1fr;gap:18px}.site-footer>.brand{grid-column:1/-1}.footer-socials{grid-column:1;flex-wrap:wrap}.footer-credit{grid-column:2;align-items:flex-end}.footer-socials a{padding:8px 10px}.footer-socials a span{font-size:10px}}
 @media(max-width:420px){.site-footer{grid-template-columns:1fr}.site-footer>.brand,.footer-socials,.footer-credit{grid-column:1}.footer-credit{align-items:flex-start;text-align:start}}
+
+/* Persian typography refinement */
+.app[dir=rtl] .tool-card h3{font-family:'Vazirmatn',sans-serif;font-size:14px;font-weight:700;line-height:1.9;letter-spacing:0}
+.app[dir=rtl] .tool-card p{font-family:'Vazirmatn',sans-serif;font-size:11px;line-height:2.05;letter-spacing:0}
+.app[dir=rtl] .filter,.app[dir=rtl] .tool-card-bottom,.app[dir=rtl] .footer-credit strong{font-family:'Vazirmatn',sans-serif;letter-spacing:0}
+.footer-socials a{width:42px;height:42px;padding:0;justify-content:center}
+.footer-socials a svg{flex-shrink:0}
